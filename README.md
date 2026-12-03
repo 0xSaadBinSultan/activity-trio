@@ -173,3 +173,7 @@ Official references: [Android widgets](https://developer.android.com/develop/ui/
 Original app code: **MIT**, copyright 2026 0xSaadBinSultan. See [LICENSE](LICENSE),
 [NOTICE](NOTICE) and [CONTRIBUTING.md](CONTRIBUTING.md). Upstream components retain
 their own licenses.
+
+## Optional Rust desktop interface
+
+A native Linux GTK3 interface is available in [native/](native/README.md). It preserves the existing sync adapters and private local data while moving the resident GUI to Rust. The installer provides rollback and preserves running/stopped status. The Android application above remains supported; desktop installation is separate. See [desktop setup](desktop/README.md).
